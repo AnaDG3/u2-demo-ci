@@ -19,7 +19,7 @@ const PORT = process.env.PORT || 3000;
 
 // Definimos una ruta "Home" (/)
 app.get('/', (req, res) => {
-  res.send('¡Hola Mundo! Este es nuestro servidor de calculadora.');
+  res.send('Esto es un mensaje para ver que se DESPLIEGA el servidor y no la app completa.');
 });
 
 // Definimos una ruta para sumar
